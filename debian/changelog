@@ -1,3 +1,11 @@
+icu (74.2-1deepin6) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-137326 (high) - ICU-23572 Add safeClone to the
+    compound text converter   Upstream: https://github.com/unicode-
+    org/icu/pull/4297
+
+ -- deepin-ci-robot <packages@deepin.org>  Mon, 28 Dec 2026 16:10:50 +0800
+
 icu (74.2-1deepin5) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
